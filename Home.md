@@ -1,3 +1,3 @@
-Página Salvamento Arteixo
+Proyecto web de un club: Salvamento Arteixo
 
 VERSIÓN: 1.0 - FECHA de la VERSIÓN: 13/12/2016
